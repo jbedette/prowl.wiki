@@ -21,8 +21,12 @@
 
 
 ## Libraries
+
+### [Specs](https://github.com/slide-rs/specs)https://github.com/jbedette/prowl
+Entity/Component/System library which stores data in ways the cache likes and does some fancy parallelization.
+
 ### [Pest](https://github.com/pest-parser/pest)
 Grammar parsing library, will be useful when we look at printing out information for the user.
 
-[Specs](https://github.com/slide-rs/specs)https://github.com/jbedette/prowl
-Entity/Component/System library which stores data in ways the cache likes and does some fancy parallelization.
+### [Termion](https://github.com/redox-os/termion)
+Pure Rust low-level TTY library.
