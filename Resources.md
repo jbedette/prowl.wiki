@@ -18,6 +18,8 @@
 
 [Storytelling, World Building, and You](https://www.youtube.com/watch?v=jd7K0EmkvPk&t=44s)
 
+[There Be Dragons: Entity Component Systems for Roguelikes](https://www.youtube.com/watch?v=fGLJC5UY2o4)
+
 ## Websites
 
 [Rogue Basin](http://www.roguebasin.com)
