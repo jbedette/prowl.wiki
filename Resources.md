@@ -26,7 +26,7 @@
 
 ## Libraries
 
-### [Specs](https://github.com/slide-rs/specs)https://github.com/jbedette/prowl
+### [Specs](https://github.com/slide-rs/specs)https://github.com/jbedette/prowl)
 Entity/Component/System library which stores data in ways the cache likes and does some fancy parallelization.
 
 ### [Pest](https://github.com/pest-parser/pest)
