@@ -14,6 +14,10 @@
 
 [Villains in Dwarf Fortress](https://www.youtube.com/watch?v=4-7TtPX5uhg&t=7s)
 
+[Machine Learning and Level Generation](https://www.youtube.com/watch?v=Z6lHExfem6U)
+
+[Storytelling, World Building, and You](https://www.youtube.com/watch?v=jd7K0EmkvPk&t=44s)
+
 ## Websites
 
 [Rogue Basin](http://www.roguebasin.com)
