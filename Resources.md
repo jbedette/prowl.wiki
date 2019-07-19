@@ -20,6 +20,8 @@
 
 [There Be Dragons: Entity Component Systems for Roguelikes](https://www.youtube.com/watch?v=fGLJC5UY2o4)
 
+[Overwatch Gameplay Architecture (ECS) and Netcode](https://www.youtube.com/watch?v=W3aieHjyNvw&t=10s)
+
 ## Websites
 
 [Rogue Basin](http://www.roguebasin.com)
