@@ -4,6 +4,8 @@
 
 [Curating Simulated Storyworlds](https://escholarship.org/uc/item/1340j5h2)
 
+[Three States and a Plan: The A.I. of F.E.A.R.](http://alumni.media.mit.edu/~jorkin/gdc2006_orkin_jeff_fear.pdf)
+
 ## Conference Talks
 
 [Practical Procedural Generation for Everyone](https://www.youtube.com/watch?v=WumyfLEa6bU)
