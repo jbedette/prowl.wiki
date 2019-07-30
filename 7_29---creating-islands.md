@@ -57,4 +57,4 @@ panel has widgets to dispaly, uibody and uiborder are just layout and color,
 
 
 
-
+to add on turn, add it to the turn dispatcher
